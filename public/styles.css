@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #D9D6CF;
+}
+
+header {
+    background-color: #3B4D41;
+    color: white;
+    padding: 10px;
+}
+
+#header-text {
+    float: right;
+    width: 85%;
+}
+
+#header-image {
+    max-width: 10%;
+    padding-left: 50px;
+}
+
+aside {
+    background-color: #FAFAFA;
+    width: 34%;
+    float: left;
+    padding-bottom: 350px;
+    color: #2F2F2F;
+}
+
+main {
+    background-color: #D9D6CF;
+    width: 65%;
+    float: right;
+    padding-bottom: 200px;
+    align-items: center;
+    padding-left: 10px;
+    color: #2F2F2F;
+}
+
+#desc {
+    text-align: center;
+    padding: 15px;
+    font-size: large;
+    font-family: "Courier New", monospace;
+}
+
+h3 {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: larger;
+    font-family:"Copperplate Gothic Light", fantasy;
+    text-decoration: underline;
+    color: #E07A5F;
+
+}
+
+header h3 {
+    text-align: left;
+    font-size: small;
+    padding: 0;
+    text-decoration: none;
+    margin-left: 0;
+}
+
+ul {
+    list-style-type: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri;
+    margin: 0;
+}
+
+li {
+    padding: 5px;
+    font-size: medium;
+}
+
+h1 {
+    font-size: 40px;
+    font-family:"Copperplate Gothic Light", fantasy;
+}
+
+.container {
+    margin-left: 10px;
+}
+
+h4 {
+    font-size: larger;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: underline;
+}
+
+h4.subtitulo {
+    font-size: large;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+main p {
+    font-size: medium;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri;
+}
+
+aside img {
+    max-width: 3%;
+}
